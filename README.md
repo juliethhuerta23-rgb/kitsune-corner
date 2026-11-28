@@ -6,7 +6,7 @@ Sitio web de una tienda en línea de productos de anime (figuras, manga, ropa y 
 
 - **Autor:** Julieth Huerta, Isaac Cubilla y Edward Hospina
 - **Curso / Profesor:** desarrollo de sitio web/Ayax Mendoza
-- **Sitio publicado:** 
+- **Sitio publicado:** https://juliethhuerta23-rgb.github.io/kitsune-corner/ 
 
 ---
 
