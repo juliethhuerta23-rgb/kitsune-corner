@@ -1,0 +1,181 @@
+/* ==========================================================
+   Kitsune Corner - Estilos
+   Colores: #14122b (noche), #ff5d73 (coral), #7b61ff (violeta), #f7f5ff (fondo)
+   Tipografía: Poppins para títulos, Inter para texto
+   ========================================================== */
+
+:root {
+  --noche: #156c74db;
+  --coral: #ec0b92;
+  --violeta: #0f46ecdb;
+  --fondo: #f7f5ff;
+  --texto: #1d1b36;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: "Poppins", Arial, sans-serif; margin: 0 0 .5em; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--violeta); }
+
+.contenedor { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+/* Enlace de accesibilidad (solo visible al usar el teclado) */
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 0; background: #ffd166; padding: .5rem; }
+
+/* ---------- Encabezado y menú ---------- */
+.cabecera { background: var(--noche); }
+
+.barra { display: flex; justify-content: space-between; align-items: center; padding: .8rem 0; }
+
+.marca { display: flex; align-items: center; gap: .6rem; color: rgb(21, 2, 29); text-decoration: none; font-weight: 700; font-size: 1.2rem; }
+.marca img { width: 40px; height: 40px; }
+
+.menu { list-style: none; display: flex; gap: .5rem; margin: 0; padding: 0; }
+.menu a { color: rgb(25, 3, 26); text-decoration: none; padding: .5rem .9rem; border-radius: 20px; display: block; }
+.menu a:hover { background: rgba(9, 237, 245, 0.829); }
+.menu a[aria-current="page"] { background: var(--coral); }
+
+.menu-boton { display: none; background: none; color: white; border: 2px solid rgb(21, 3, 21); border-radius: 6px; font-size: 1.3rem; padding: .3rem .7rem; cursor: pointer; }
+
+/* ---------- Botón ---------- */
+.boton { display: inline-block; background: var(--coral); color: rgb(255, 255, 255); border: 0; padding: .7rem 1.5rem; border-radius: 20px; text-decoration: none; font-weight: 600; cursor: pointer; }
+.boton:hover { background: #e94560; }
+.boton.secundario { background: transparent; border: 2px solid white; }
+
+/* ---------- Secciones ---------- */
+.heroe { background: linear-gradient(135deg, var(--noche), var(--violeta)); color: white; padding: 4rem 0; }
+.heroe .contenedor { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.heroe h1 { font-size: 2.6rem; }
+.heroe img { border-radius: 12px; }
+.heroe .acciones { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.2rem; }
+
+.etiqueta { background: #16041d; color: var(--noche); padding: .2rem .8rem; border-radius: 20px; font-weight: 600; font-size: .85rem; }
+
+.cabecera-pagina { background: var(--noche); color: white; text-align: center; padding: 2.5rem 0; }
+.cabecera-pagina h1 { margin: 0; }
+.cabecera-pagina p { margin: .3rem 0 0; }
+
+.seccion { padding: 3rem 0; }
+.seccion.alterna { background: white; }
+.seccion h2 { text-align: center; }
+.intro { text-align: center; max-width: 60ch; margin: 0 auto 2rem; }
+
+/* ---------- Cuadrículas (CSS Grid) ---------- */
+.cuadricula { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem; }
+.cuadricula.tres { grid-template-columns: repeat(3, 1fr); }
+.valores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.dos-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.dos-columnas img { border-radius: 12px; }
+
+.tarjeta { background: white; border-radius: 12px; box-shadow: 0 4px 14px rgba(0, 0, 0, .12); overflow: hidden; display: flex; flex-direction: column; }
+.tarjeta .contenido { padding: 1rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; }
+.tarjeta h3 { margin: 0; font-size: 1.1rem; }
+.tarjeta .boton { margin-top: auto; text-align: center; }
+.precio { color: var(--coral); font-weight: 700; font-size: 1.2rem; }
+
+.beneficio { text-align: center; padding: 1.5rem; background: var(--fondo); border-radius: 12px; }
+.icono { font-size: 2rem; }
+
+/* ---------- Galería ---------- */
+.galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.galeria img { width: 100%; border-radius: 12px; }
+
+/* ---------- Tabla ---------- */
+.tabla-envios { width: 100%; border-collapse: collapse; background: white; }
+.tabla-envios th, .tabla-envios td { padding: .8rem; text-align: left; border-bottom: 1px solid #ddd; }
+.tabla-envios thead th { background: var(--noche); color: rgb(22, 2, 23); }
+
+/* ---------- Formulario ---------- */
+.contacto-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; align-items: start; }
+
+.formulario { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 14px rgba(0, 0, 0, .12); }
+.campo { margin-bottom: 1rem; }
+.campo label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.campo input, .campo select, .campo textarea { width: 100%; padding: .6rem; border: 2px solid #ccc; border-radius: 8px; font: inherit; }
+.campo input:focus, .campo select:focus, .campo textarea:focus { border-color: var(--violeta); outline: none; }
+.check { display: flex; gap: .5rem; align-items: center; }
+.check input { width: auto; }
+
+.mensaje-exito { display: none; margin-top: 1rem; padding: 1rem; border-radius: 8px; background: #d9f7f2; font-weight: 600; }
+.mensaje-exito.visible { display: block; }
+.mensaje-exito.error-aviso { background: #ffe0e3; color: #8a1c2b; }
+
+.info-contacto { background: var(--noche); color: rgb(50, 7, 54); padding: 2rem; border-radius: 12px; }
+.info-contacto a { color: #1f041d; }
+.info-contacto ul { list-style: none; padding: 0; margin: 0; }
+.info-contacto li { margin-bottom: .8rem; }
+
+/* ---------- Pie de página ---------- */
+.pie { background: var(--noche); color: #f0e9f0; padding: 2rem 0 1rem; }
+.pie-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
+.pie h3 { color: rgb(237, 229, 236); font-size: 1rem; }
+.pie ul { list-style: none; padding: 0; margin: 0; }
+.pie a { color: #f7f1f7; }
+.derechos { text-align: center; font-size: .85rem; margin-top: 1.5rem; }
+
+/* ---------- Responsive (móviles y tablets) ---------- */
+@media (max-width: 800px) {
+  .menu-boton { display: block; }
+  .cabecera { position: relative; }
+  .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: var(--noche); padding: .5rem 5%; z-index: 10; }
+  .menu.abierto { display: flex; }
+
+  .heroe .contenedor, .dos-columnas, .contacto-grid, .pie-grid { grid-template-columns: 1fr; }
+  .cuadricula.tres, .valores { grid-template-columns: 1fr; }
+  .galeria { grid-template-columns: repeat(2, 1fr); }
+  .heroe h1 { font-size: 2rem; }
+}
+
+@media (max-width: 480px) {
+  .galeria { grid-template-columns: 1fr; }
+}
+
+/* ---------- Botones de categorías (página de productos) ---------- */
+.categorias { background: white; padding: 1.2rem 0; border-bottom: 1px solid #e6e2fa; }
+.categorias .contenedor { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; }
+.categorias .boton { background: var(--violeta); }
+.categorias .boton:hover { background: var(--coral); }
+
+/* ---------- Íconos animados de los beneficios ---------- */
+.beneficio .icono {
+  display: inline-block; /* necesario para que el ícono se pueda mover */
+}
+
+/* 1) Camión: avanza de lado a lado, como si fuera en camino */
+.beneficio:nth-child(1) .icono {
+  animation: camion 2s ease-in-out infinite;
+}
+@keyframes camion {
+  0%, 100% { transform: translateX(-10px); }
+  50%      { transform: translateX(10px); }
+}
+
+/* 2) Check: late (se agranda y se encoge) */
+.beneficio:nth-child(2) .icono {
+  animation: latido 1.5s ease-in-out infinite;
+}
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.25); }
+}
+
+/* 3) Mensaje: flota hacia arriba y abajo y se balancea un poco */
+.beneficio:nth-child(3) .icono {
+  animation: flotar 2.2s ease-in-out infinite;
+}
+@keyframes flotar {
+  0%, 100% { transform: translateY(0) rotate(-6deg); }
+  50%      { transform: translateY(-10px) rotate(6deg); }
+}

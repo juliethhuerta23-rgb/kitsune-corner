@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Kitsune Corner">
+  <circle cx="32" cy="32" r="30" fill="#14122b"/>
+  <path d="M10 18 L22 28 L32 24 L42 28 L54 18 L52 40 C50 52 40 58 32 58 C24 58 14 52 12 40 Z" fill="#ff5d73"/>
+  <path d="M22 40 Q26 44 30 40" stroke="#14122b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M34 40 Q38 44 42 40" stroke="#14122b" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="32" cy="48" r="3" fill="#14122b"/>
+</svg>
